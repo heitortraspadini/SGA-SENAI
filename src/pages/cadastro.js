@@ -19,7 +19,9 @@ function Cadastro() {
   return (
     <form onSubmit={handleSubmit}>
       <input value={username_usuario} onChange={e => setNome(e.target.value)} placeholder="Nome" />
+      <br />
       <input type="password" value={senha_usuario} onChange={e => setSenha(e.target.value)} placeholder="Senha" />
+      <br />
       <select value={tipo_usuario} onChange={e => setTipo(e.target.value)}>
         <option value="aluno">Aluno</option>
         <option value="professor">Professor</option>
